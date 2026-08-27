@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "project_id": "fb323299-2ed5-4935-911a-c5bdedd75d23",
+  "title": "Cultura Plaza de los Ponchos",
+  "description": "",
+  "intro_audio": null,
+  "start_scene_id": "abba0e42-8ff7-4e1c-9f46-bdcd663aee7a",
+  "scenes": [
+    {
+      "id": "abba0e42-8ff7-4e1c-9f46-bdcd663aee7a",
+      "title": "Escena 1",
+      "description": "",
+      "panorama": "assets/panoramas/1aebb3ee-60a4-4ec0-afb9-6fddbcd6dbcb.png",
+      "initial_view": {
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "zoom": 50.0
+      },
+      "narration_audio": null,
+      "hotspots": []
+    }
+  ]
+}
